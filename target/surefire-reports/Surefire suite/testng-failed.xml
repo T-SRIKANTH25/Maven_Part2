@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="MavenPart2_Pkg.TwoTest">
+        <methods>
+          <include name="mTwo"/>
+        </methods>
+      </class> <!-- MavenPart2_Pkg.TwoTest -->
+      <class name="MavenPart2_Pkg.ThreeTest">
+        <methods>
+          <include name="mThree"/>
+          <include name="Closure"/>
+        </methods>
+      </class> <!-- MavenPart2_Pkg.ThreeTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
